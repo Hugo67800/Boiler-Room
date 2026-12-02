@@ -1,0 +1,37 @@
+{
+  "variants": {
+    "temp=0": {
+      "model": "chaudieres:block/mixing_valve"
+    },
+    "temp=1": {
+      "model": "chaudieres:block/mixing_valve"
+    },
+    "temp=2": {
+      "model": "chaudieres:block/mixing_valve"
+    },
+    "temp=3": {
+      "model": "chaudieres:block/mixing_valve"
+    },
+    "temp=4": {
+      "model": "chaudieres:block/mixing_valve"
+    },
+    "temp=5": {
+      "model": "chaudieres:block/mixing_valve"
+    },
+    "temp=6": {
+      "model": "chaudieres:block/mixing_valve"
+    },
+    "temp=7": {
+      "model": "chaudieres:block/mixing_valve"
+    },
+    "temp=8": {
+      "model": "chaudieres:block/mixing_valve"
+    },
+    "temp=9": {
+      "model": "chaudieres:block/mixing_valve"
+    },
+    "temp=10": {
+      "model": "chaudieres:block/mixing_valve"
+    }
+  }
+}

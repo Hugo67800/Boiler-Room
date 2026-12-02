@@ -1,0 +1,12 @@
+{
+  "variants": {
+    "facing=north,lit=false": { "model": "chaudieres:block/boiler" },
+    "facing=east,lit=false":  { "model": "chaudieres:block/boiler", "y": 90 },
+    "facing=south,lit=false": { "model": "chaudieres:block/boiler", "y": 180 },
+    "facing=west,lit=false":  { "model": "chaudieres:block/boiler", "y": 270 },
+    "facing=north,lit=true":  { "model": "chaudieres:block/boiler_on" },
+    "facing=east,lit=true":   { "model": "chaudieres:block/boiler_on", "y": 90 },
+    "facing=south,lit=true":  { "model": "chaudieres:block/boiler_on", "y": 180 },
+    "facing=west,lit=true":   { "model": "chaudieres:block/boiler_on", "y": 270 }
+  }
+}

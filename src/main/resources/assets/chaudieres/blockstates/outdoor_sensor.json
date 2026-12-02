@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "chaudieres:block/outdoor_sensor"
+    },
+    "facing=east": {
+      "model": "chaudieres:block/outdoor_sensor",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "chaudieres:block/outdoor_sensor",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "chaudieres:block/outdoor_sensor",
+      "y": 270
+    }
+  }
+}

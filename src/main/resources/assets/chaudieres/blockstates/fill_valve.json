@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "open=false": {
+      "model": "chaudieres:block/fill_valve"
+    },
+    "open=true": {
+      "model": "chaudieres:block/fill_valve_open"
+    }
+  }
+}

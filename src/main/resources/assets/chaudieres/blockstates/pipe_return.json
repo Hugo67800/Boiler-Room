@@ -1,0 +1,115 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "chaudieres:block/pipe_return_center"
+      }
+    },
+    {
+      "when": {
+        "north": "on"
+      },
+      "apply": {
+        "model": "chaudieres:block/pipe_return_side"
+      }
+    },
+    {
+      "when": {
+        "north": "blocked"
+      },
+      "apply": {
+        "model": "chaudieres:block/pipe_return_cap"
+      }
+    },
+    {
+      "when": {
+        "east": "on"
+      },
+      "apply": {
+        "model": "chaudieres:block/pipe_return_side",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "east": "blocked"
+      },
+      "apply": {
+        "model": "chaudieres:block/pipe_return_cap",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": "on"
+      },
+      "apply": {
+        "model": "chaudieres:block/pipe_return_side",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "south": "blocked"
+      },
+      "apply": {
+        "model": "chaudieres:block/pipe_return_cap",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": "on"
+      },
+      "apply": {
+        "model": "chaudieres:block/pipe_return_side",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "west": "blocked"
+      },
+      "apply": {
+        "model": "chaudieres:block/pipe_return_cap",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "up": "on"
+      },
+      "apply": {
+        "model": "chaudieres:block/pipe_return_side",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "up": "blocked"
+      },
+      "apply": {
+        "model": "chaudieres:block/pipe_return_cap",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "down": "on"
+      },
+      "apply": {
+        "model": "chaudieres:block/pipe_return_side",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "down": "blocked"
+      },
+      "apply": {
+        "model": "chaudieres:block/pipe_return_cap",
+        "x": 90
+      }
+    }
+  ]
+}

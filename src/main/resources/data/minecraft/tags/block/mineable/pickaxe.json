@@ -1,0 +1,30 @@
+{
+  "replace": false,
+  "values": [
+    "chaudieres:boiler",
+    "chaudieres:burner",
+    "chaudieres:electric_burner",
+    "chaudieres:thermostat",
+    "chaudieres:vessel",
+    "chaudieres:circulator",
+    "chaudieres:fill_valve",
+    "chaudieres:balloon",
+    "chaudieres:pipe_supply",
+    "chaudieres:pipe_return",
+    "chaudieres:radiator",
+    "chaudieres:flue",
+    "chaudieres:outdoor_sensor",
+    "chaudieres:collector_supply",
+    "chaudieres:collector_return",
+    "chaudieres:mixing_valve",
+    "chaudieres:balloon_large",
+    "chaudieres:supervision_panel",
+    "chaudieres:condensing_burner",
+    "chaudieres:heat_pump",
+    "chaudieres:solar_panel",
+    {
+      "id": "chaudieres:electric_heater",
+      "required": false
+    }
+  ]
+}

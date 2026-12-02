@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "IPI"
+  ],
+  "key": {
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "P": {
+      "item": "chaudieres:pipe_return"
+    }
+  },
+  "result": {
+    "id": "chaudieres:collector_return",
+    "count": 1
+  }
+}

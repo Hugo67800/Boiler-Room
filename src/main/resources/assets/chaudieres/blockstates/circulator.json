@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "running=true": {
+      "model": "chaudieres:block/circulator"
+    },
+    "running=false": {
+      "model": "chaudieres:block/circulator_off"
+    }
+  }
+}

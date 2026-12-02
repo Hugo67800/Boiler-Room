@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "chaudieres:block/supervision_panel"
+    },
+    "facing=east": {
+      "model": "chaudieres:block/supervision_panel",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "chaudieres:block/supervision_panel",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "chaudieres:block/supervision_panel",
+      "y": 270
+    }
+  }
+}
